@@ -1,5 +1,3 @@
-# Security
-
 ## File permissions/ownership
 Generally, Superliminal can be configured with proper ownership and permission settings using the following commands
 ```
