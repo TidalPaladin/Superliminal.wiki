@@ -1,3 +1,4 @@
-Welcome to the Superliminal wiki!
+# Superliminal Wiki
 
-Wiki pages:
+## Wiki pages:
+[Planned Improvements](https://github.com/TidalPaladin/Superliminal/wiki/Planned-Improvements)
